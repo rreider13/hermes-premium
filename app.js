@@ -1,4 +1,4 @@
-﻿(function () {
+(function () {
   "use strict";
 
   const data = window.HERMES_DATA;
@@ -52,13 +52,13 @@
       <article class="product-card">
         <a href="products.html#product-${product.id}" class="product-card__image">
           <img src="${product.image}" alt="${productText(product, "name")}" loading="lazy">
-          <span>${category === "salmon" ? (state.language === "he" ? "×¡×œ×ž×•×Ÿ" : category.toUpperCase()) : (state.language === "he" ? "×ž×•×¦×¨ ×ž×¢×•×©×Ÿ" : category.toUpperCase())}</span>
+          <span>${category === "salmon" ? (state.language === "he" ? "סלמון" : category.toUpperCase()) : (state.language === "he" ? "מוצר מעושן" : category.toUpperCase())}</span>
         </a>
         <div class="product-card__body">
           <p class="product-card__number">${String(product.id).padStart(2, "0")}</p>
           <h3>${productText(product, "name")}</h3>
           <p>${productText(product, "description")}</p>
-          <button class="product-link" type="button" data-product="${product.id}"><span>${t("productDescription")}</span> â†</button>
+          <button class="product-link" type="button" data-product="${product.id}"><span>${t("productDescription")}</span> ←</button>
         </div>
       </article>`;
   }
@@ -103,7 +103,7 @@
       <div class="dialog-product">
         <div class="dialog-product__image"><img src="${product.image}" alt="${productText(product, "name")}"></div>
         <div class="dialog-product__copy">
-          <p class="eyebrow">${state.language === "he" ? "×ž×•×¦×¨ ×œ×”×¨×ž×¡ ×¤×¨×ž×™×•×" : "HERMES PREMIUM PRODUCT"}</p>
+          <p class="eyebrow">${state.language === "he" ? "מוצר להרמס פרמיום" : "HERMES PREMIUM PRODUCT"}</p>
           <h2>${productText(product, "name")}</h2>
           <p>${productText(product, "description")}</p>
           <dl>${fields.map(([label, field]) => `<div><dt>${t(label)}</dt><dd>${product[field] || t("pending")}</dd></div>`).join("")}</dl>
@@ -149,4 +149,3 @@
   const productHash = location.hash.match(/^#product-(\d+)$/);
   if (productHash) setTimeout(() => openProduct(productHash[1]), 0);
 })();
-

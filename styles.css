@@ -1,4 +1,4 @@
-﻿:root {
+:root {
   --ink: #0b1719;
   --ink-soft: #132326;
   --paper: #f3f0e8;
@@ -100,7 +100,7 @@ h1, h2 { font-family: var(--serif); font-weight: 500; letter-spacing: -.025em; l
 .floating-badge small { color: rgba(255, 255, 255, .56); }
 .check-list { list-style: none; padding: 12px 0 24px; margin: 0; }
 .check-list li { padding: 12px 33px 12px 0; border-bottom: 1px solid var(--line); position: relative; }
-.check-list li::before { content: "âœ“"; position: absolute; right: 0; color: var(--rust); }
+.check-list li::before { content: "✓"; position: absolute; right: 0; color: var(--rust); }
 .stats-section { background: var(--ink-soft); color: var(--white); padding-block: 80px; }
 .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 35px; margin-top: 35px; }
 .stats-grid div { border-inline-start: 1px solid rgba(255, 255, 255, .15); padding-inline-start: 26px; display: grid; gap: 8px; }
@@ -296,4 +296,3 @@ html[dir="ltr"] .check-list li::before { right: auto; left: 0; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
-
